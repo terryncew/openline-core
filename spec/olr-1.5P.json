@@ -1,0 +1,71 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OpenLine Receipt (OLR/1.5-P)",
+  "type": "object",
+  "required": ["version", "issued_at", "model", "run", "dials", "badge", "signature"],
+  "properties": {
+    "version": { "type": "string", "const": "OLR/1.5-P" },
+    "issued_at": { "type": "string", "format": "date-time" },
+
+    "model": {
+      "type": "object",
+      "required": ["family", "fingerprint"],
+      "properties": {
+        "family": { "type": "string" },
+        "fingerprint": { "type": "string" }
+      }
+    },
+
+    "precision": {
+      "description": "Declares numeric precision used at training and inference. No tensors logged.",
+      "type": "object",
+      "required": ["train_dtype", "infer_dtype", "mismatch"],
+      "properties": {
+        "train_dtype": { "type": "string", "enum": ["fp16","bf16","fp32","unknown"] },
+        "infer_dtype": { "type": "string", "enum": ["fp16","bf16","fp32","unknown"] },
+        "mismatch": { "type": "boolean" },
+        "note": { "type": "string" }
+      }
+    },
+
+    "run": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "id": { "type": "string" },
+        "ts": { "type": "string", "format": "date-time" }
+      }
+    },
+
+    "dials": {
+      "type": "object",
+      "required": ["stress","drift","coherence","precision_consistency","precision_risk"],
+      "properties": {
+        "stress": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "drift": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "coherence": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "precision_consistency": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "precision_risk": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+      }
+    },
+
+    "badge": {
+      "type": "string",
+      "enum": ["GREEN","AMBER","RED"]
+    },
+
+    "signature": {
+      "type": "object",
+      "required": ["alg","pub","sig","digest"],
+      "properties": {
+        "alg": { "type": "string", "enum": ["ed25519","none"] },
+        "pub": { "type": "string" },
+        "sig": { "type": "string" },
+        "digest": {
+          "description": "Digest MUST include precision.train_dtype and precision.infer_dtype.",
+          "type": "string"
+        }
+      }
+    }
+  }
+}
