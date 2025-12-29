@@ -53,6 +53,9 @@ and guard outcomes.
 Repo: https://github.com/terryncew/COLE-Coherence-Layer-Engine-/  
 COLE consumes `docs/receipt.latest.json` and renders a clean dashboard.
 
+AISP (Trust-First): Curiosity is free; settlement is gated.
+See: openline-hub → /aisp/
+
 ---
 
 ## License & citation
