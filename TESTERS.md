@@ -1,5 +1,7 @@
 # Tester Guide — COLE & OpenLine (Open Alpha)
 
+> COLE is no longer public; this guide is preserved as the 2025 alpha record. For the current stack, see [openline-wallet](https://github.com/terryncew/openline-wallet).
+
 This guide takes a tester from zero → a signed receipt and a dashboard tile in ~5 minutes.
 
 > **TL;DR**

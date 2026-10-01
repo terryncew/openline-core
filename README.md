@@ -52,10 +52,9 @@ and guard outcomes.
 
 ---
 
-## Next step: pair with COLE
+## Next step: the current stack
 
-Repo: https://github.com/terryncew/COLE-Coherence-Layer-Engine-/  
-COLE consumes `docs/receipt.latest.json` and renders a clean dashboard.
+COLE is no longer public. For the current OpenLine stack, start with [openline-wallet](https://github.com/terryncew/openline-wallet).
 
 AISP (Trust-First): Curiosity is free; settlement is gated.
 See: openline-hub → /aisp/
