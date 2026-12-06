@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: OpenLine Core (OLP)
+authors:
+  - family-names: White
+    given-names: Terrynce
+repository-code: 'https://github.com/terryncew/openline-core'
+url: 'https://github.com/terryncew/openline-core'
+license: MIT
+abstract: >-
+  Auditable frames for AI runs: a tiny server returning compact digests and
+  telemetry for reasoning frames, with signed receipts. Research reference
+  for the OpenLine Protocol; the current stack is openline-wallet.
+keywords:
+  - ai-agents
+  - authorization
+  - receiver-owned-authorization
+  - signed-receipts
+# The identifier below is RELATED RESEARCH, not a software release.
+# Cite the software via this file; cite the paper via its DOI.
+references:
+  - type: report
+    title: 'Receiver-Owned Authority for AI Agents: Portable Mandates, Receiver Enforcement, and Verifiable Receipts'
+    authors:
+      - family-names: White
+        given-names: Terrynce A.
+    year: 2026
+    doi: 10.5281/zenodo.23219814
+    url: 'https://doi.org/10.5281/zenodo.23219814'
+    notes: 'OpenLine technical paper I (v1.0)'
