@@ -1,16 +1,24 @@
 # OpenLine Core (OLP)
 
-**Receiver-owned authorization: the system receiving an agent's request decides what the agent may do, not the agent's vendor.**
+**The original OpenLine research reference: make structured reasoning frames inspectable by software.**
 
-Tiny server for auditable “frames” of reasoning.  
-Send a frame → get back a compact **digest** + **telemetry** JSON.  
-Designed to pair with COLE (which turns receipts into a simple dashboard).
+The 2025 prototype defines a JSON schema, graph digests, telemetry and a
+local server demonstration. It is the starting point for the later
+OpenLine receipt and authorization ecosystem, not the current receiver
+authorization implementation. See the demo instructions below and the [research foundation](#research-foundation).
 
-> Research reference for the OpenLine Protocol. For the current stack, see [openline-wallet](https://github.com/terryncew/openline-wallet).
+For current receiver-owned authorization, use [OpenLine Wallet](https://github.com/terryncew/openline-wallet)
+and [Receipt Gate](https://github.com/terryncew/openline-receipt-gate);
+the receiver decides what the agent may do, not its vendor. For the current
+portable receipt contract, see [OLP Wire Canon](https://github.com/terryncew/olp-wire-canon).
 
 ---
 
 ## Quickstart (≈60–90s)
+
+Historical demo instructions retained for reference. This checkout contains
+both a frame/digest bus and a separate FastAPI logging shim; their response
+formats differ. The example is not a present-day authorization or security test.
 
 ```bash
 # clone
